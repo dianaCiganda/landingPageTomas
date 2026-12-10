@@ -1,3 +1,7 @@
+/* ==========================================
+   CONTENEDOR PRINCIPAL DE NOTICIAS
+========================================== */
+
 .projects {
     width: 100%;
     padding: 0;
@@ -13,10 +17,6 @@
     padding: 0;
 }
 
-/* ==========================================
-   SECTION TITLE
-========================================== */
-
 .section-tag {
     display: inline-block;
     margin-bottom: 24px;
@@ -29,17 +29,17 @@
 }
 
 /* ==========================================
-   PROJECT CARD
+   TARJETA DE LA NOTICIA
 ========================================== */
 
 .project-item {
-    background: #f8faf9;
+    background: rgb(248, 250, 249);
     border-radius: 8px;
     padding: 28px 32px;
     margin-bottom: 40px;
-    border-left: 4px solid #2ec4b6;
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
-    transition: all 0.2s ease;
+    border-left: 4px solid rgb(46, 196, 182);
+    box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 4px;
+    transition: 0.2s;
     cursor: default;
     line-height: 1.2;
 }
@@ -54,7 +54,7 @@
 }
 
 /* ==========================================
-   LAYOUT  →  texto arriba, imágenes debajo
+   LAYOUT Y ENCABEZADO (TÍTULO + FECHA)
 ========================================== */
 
 .project-item-layout {
@@ -64,25 +64,68 @@
     align-items: stretch;
 }
 
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.project-title {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1a2a3a;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    text-decoration: none;
+    flex: 1;
+}
+
+.project-title:hover {
+    color: #0d6b61;
+    text-decoration: none;
+}
+
+.news-date {
+    font-size: 0.85rem;
+    color: #718096;
+    font-weight: 500;
+    white-space: nowrap;
+    margin-top: 4px; 
+}
+
+/* ==========================================
+   IMÁGENES BASE
+========================================== */
+
 .project-item-image {
-    flex: 0 0 auto;
+    cursor: pointer;
     width: 100%;
     max-width: 100%;
-    cursor: pointer;
-    margin-top:20px;
+    margin-top: 20px;
+    flex: 0 0 auto;
+}
+
+/* Centra la imagen cuando es única */
+.project-item-image:not(.project-item-image--multi) {
+    display: flex;
+    justify-content: center;
 }
 
 .project-image {
+    object-fit: contain;
     width: auto;
     max-width: 100%;
-    max-height: 420px;
     height: auto;
-    border-radius: 6px;
-    object-fit: contain;
+    max-height: 420px;
     display: block;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 2px 6px;
+    border-radius: 6px;
     margin: 0 auto;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s ease;
+    transition: transform 0.2s;
 }
 
 .project-image:hover {
@@ -94,120 +137,75 @@
     min-width: 0;
 }
 
-/* ==========================================
-   TITLE
-========================================== */
-
-.project-title {
-    margin: 0;
-    font-size: 1.4rem;
-    font-weight: 700;
-    line-height: 1.3;
-    color: #1a2a3a;
-    cursor: pointer;
-    transition: color 0.2s ease;
-    text-decoration: none;
-}
-
-.project-title:hover {
-    color: #0d6b61;
-    text-decoration: none;
+/* La primera imagen achicada */
+.project-image.small-image {
+    max-height: 270px;
 }
 
 /* ==========================================
-   ACTION BUTTONS
+   NOTICIA CON 2 IMÁGENES (PAREJA)
 ========================================== */
 
-.project-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-top: 8px;
-}
-
-.view-project-btn {
-    display: inline-flex;
+.project-item-image.project-item-image--multi:not(:has(> :nth-child(3))) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    padding: 8px 16px;
-    background: transparent;
-    color: #1a6b61;
-    border: 2px solid #1a6b61;
-    border-radius: 6px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-    transition: all .2s ease;
-    line-height: 1.2;
-    white-space: nowrap;
-    flex-shrink: 0;
 }
 
-.view-project-btn:hover {
-    background: #1a6b61;
-    color: white;
-    transform: translateX(2px);
-}
-
-/* ==========================================
-   STATUS BUTTONS
-========================================== */
-
-.status-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 8px 14px;
-    border-radius: 6px;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    white-space: nowrap;
-    cursor: default;
-    pointer-events: none;
-    user-select: none;
-    line-height: 1.2;
-    border-width: 2px;
-    flex-shrink: 0;
-}
-
-.status-btn-active {
-    background: #dcfce7;
-    color: #15803d;
-    border: 2px solid #22c55e;
-}
-
-.status-btn-finalized {
-    background: #fee2e2;
-    color: #b91c1c;
-    border: 2px solid #ef4444;
-}
-
-/* ==========================================
-   NEWS - EXTRA
-========================================== */
-
-/* Múltiples imágenes dentro de una noticia → en fila */
-.project-item-image--multi {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
-}
-
-.project-item-image--multi .project-image {
-    flex: 1 1 200px;
-    max-width: 320px;
+.project-item-image.project-item-image--multi:not(:has(> :nth-child(3))) .project-image {
     width: 100%;
-    height: auto;
-    margin: 0;
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 2px 6px;
 }
 
-/* Párrafos de la noticia */
+/* ==========================================
+   NOTICIA CON 3 IMÁGENES (2 ARRIBA, 1 ABAJO)
+========================================== */
+
+/* Grilla para 2 columnas centrada y con ancho máximo */
+.project-item-image.project-item-image--multi:has(> :nth-child(3)) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px; 
+    align-items: center;
+    justify-content: center;
+    max-width: 750px; 
+    margin: 0 auto;   
+}
+
+/* Las 2 imágenes de arriba */
+.project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover; 
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 2px 6px;
+}
+
+/* Margen superior a las 2 primeras */
+.project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image:nth-child(1),
+.project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image:nth-child(2) {
+    margin-top: 20px;
+}
+
+/* La 3ra imagen centrada, más chica, con más altura y SIN RECORTES */
+.project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image:nth-child(3) {
+    grid-column: 1 / -1; 
+    width: 75%; 
+    height: 260px; 
+    object-fit: contain; 
+    justify-self: center; 
+    margin-top: 8px; 
+}
+
+/* ==========================================
+   TEXTOS Y ENLACES
+========================================== */
+
 .news-text {
     margin-top: 10px;
 }
@@ -223,7 +221,6 @@
     margin-top: 0;
 }
 
-/* Enlaces dentro de las noticias */
 .news-link {
     color: #1a6b61;
     font-weight: 600;
@@ -236,279 +233,30 @@
 }
 
 /* ==========================================
-   RESPONSIVE - EXACTAMENTE IGUAL A PUBLICATIONS
+   RESPONSIVE (SINTAXIS MODERNA)
 ========================================== */
 
-/* TABLETS (850-701px) */
-@media screen and (max-width: 850px) and (min-width: 701px) {
+@media screen and (width <= 850px) {
     .project-item {
         padding: 22px 24px;
         margin-bottom: 28px;
     }
-    .project-item:last-child {
-        margin-bottom: 0;
-    }
-    .project-item-image {
-        max-width: 100%;
-    }
-    .project-image {
-        max-height: 360px;
-    }
     .project-title {
         font-size: 1.2rem;
-    }
-    .view-project-btn {
-        font-size: 0.8rem;
-        padding: 6px 14px;
-    }
-    .status-btn {
-        font-size: 0.7rem;
-        padding: 6px 12px;
-    }
-    .project-actions {
-        gap: 6px;
-        margin-top: 6px;
-    }
-    .project-item-layout {
-        gap: 14px;
-    }
-    .section-tag {
-        margin-bottom: 20px;
     }
     .news-paragraph {
         font-size: 0.9rem;
     }
 }
 
-/* MOBILE (≤700px) */
-@media screen and (max-width: 700px) {
+@media screen and (width <= 700px) {
     .project-item-layout {
+        text-align: center;
         flex-direction: column;
         align-items: center;
-        text-align: center;
         gap: 12px;
     }
-    .project-item-image {
-        width: 100%;
-        max-width: 100%;
-    }
-    .project-image {
-        max-height: 320px;
-    }
-    .project-item-image--multi .project-image {
-        flex: 1 1 140px;
-        max-width: 220px;
-    }
-    .project-item-content {
-        width: 100%;
-    }
-    .project-title {
-        font-size: 1.2rem;
-        text-align: center;
-    }
-    .project-actions {
-        justify-content: center;
-        gap: 6px;
-        margin-top: 6px;
-        flex-wrap: wrap;
-    }
-    .project-item {
-        padding: 18px 16px;
-        margin-bottom: 24px;
-    }
-    .project-item:last-child {
-        margin-bottom: 0;
-    }
-    .view-project-btn {
-        font-size: 0.8rem;
-        padding: 6px 14px;
-    }
-    .status-btn {
-        font-size: 0.7rem;
-        padding: 6px 12px;
-    }
-    .section-tag {
-        margin-bottom: 18px;
-    }
-}
-
-/* SMALL MOBILE (550-401px) */
-@media screen and (max-width: 550px) and (min-width: 401px) {
-    .project-item {
-        padding: 18px 16px;
-        margin-bottom: 24px;
-    }
-    .project-item:last-child {
-        margin-bottom: 0;
-    }
-    .project-title {
-        font-size: 1.1rem;
-    }
-    .project-image {
-        max-height: 280px;
-    }
-    .project-item-image--multi .project-image {
-        flex: 1 1 120px;
-        max-width: 180px;
-    }
-    .view-project-btn {
-        font-size: 0.8rem;
-        padding: 6px 14px;
-    }
-    .status-btn {
-        font-size: 0.7rem;
-        padding: 6px 12px;
-    }
-}
-
-/* VERY SMALL MOBILE (≤400px) */
-@media screen and (max-width: 400px) {
-    .project-item {
-        padding: 14px 12px;
-        border-left-width: 3px;
-        margin-bottom: 24px;
-    }
-    .project-item:last-child {
-        margin-bottom: 0;
-    }
-    .project-item-image {
-        width: 100%;
-        max-width: 100%;
-    }
-    .project-image {
-        max-height: 240px;
-    }
-    .project-item-image--multi .project-image {
-        flex: 1 1 100px;
-        max-width: 150px;
-    }
-    .project-title {
-        font-size: 1rem;
-    }
-    .view-project-btn {
-        font-size: 0.75rem;
-        padding: 5px 12px;
-        border-width: 1.5px;
-    }
-    .status-btn {
-        font-size: 0.65rem;
-        padding: 5px 12px;
-        border-width: 1.5px;
-    }
-    .project-actions {
-        gap: 5px;
-        margin-top: 5px;
-    }
-}
-/* ==========================================
-   FOTOS DE LA NOTICIA EN PAREJA (MAPA Y GRÁFICO)
-========================================== */
-
-/* 1. Convertimos el contenedor en una cuadrícula de 2 columnas */
-.project-item-image.project-item-image--multi {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    align-items: center;
-    justify-content: center;
-}
-
-/* 2. Hacemos que la 3ra imagen ocupe todo el ancho de la fila de abajo */
-.project-item-image.project-item-image--multi .project-image:nth-child(3) {
-    grid-column: 1 / -1;
-    max-width: 100%;
-    margin-top: 8px;
-}
-
-/* 3. Forzamos a las dos primeras imágenes a tener el mismo alto y mantener proporción */
-.project-item-image.project-item-image--multi .project-image.news-side-by-side {
-    width: 100%;
-    height: 350px; /* Puedes subir o bajar este número a tu gusto */
-    object-fit: contain; /* Evita que se deformen */
-    background-color: #f8faf9; /* Fondo sutil por si queda espacio en los bordes */
-    padding: 8px;
-    margin: 0;
-    box-sizing: border-box;
-    border: 1px solid #e8ecef;
-}
-
-/* ==========================================
-   RESPONSIVE (Para celulares)
-========================================== */
-@media screen and (max-width: 700px) {
-    .project-item-image.project-item-image--multi {
-        display: flex;
-        flex-direction: column;
-    }
     
-    .project-item-image.project-item-image--multi .project-image.news-side-by-side {
-        height: auto;
-        max-height: 400px;
-        width: 100%;
-    }
-}
-/* ==========================================
-   HEADER (TÍTULO + FECHA ESTILO BLOG)
-========================================== */
-
-.project-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 16px;
-    margin-bottom: 12px;
-}
-
-.project-title {
-    flex: 1;
-}
-
-.news-date {
-    font-size: 0.85rem;
-    color: #718096;
-    font-weight: 500;
-    white-space: nowrap;
-    margin-top: 4px; 
-}
-
-
-/* ==========================================
-   FOTOS DE LA NOTICIA EN PAREJA (MAPA Y GRÁFICO)
-========================================== */
-
-/* 1. Convertimos el contenedor en una cuadrícula de 2 columnas */
-.project-item-image.project-item-image--multi {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    align-items: center;
-    justify-content: center;
-}
-
-/* 2. Hacemos que la 3ra imagen ocupe todo el ancho de la fila de abajo */
-.project-item-image.project-item-image--multi .project-image:nth-child(3) {
-    grid-column: 1 / -1;
-    max-width: 100%;
-    margin-top: 8px;
-}
-
-/* 3. Forzamos a las dos primeras imágenes a tener el mismo alto y mantener proporción */
-.project-item-image.project-item-image--multi .project-image.news-side-by-side {
-    width: 100%;
-    height: 350px; 
-    object-fit: contain; 
-    background-color: #f8faf9; 
-    padding: 8px;
-    margin: 0;
-    box-sizing: border-box;
-    border: 1px solid #e8ecef;
-}
-
-
-/* ==========================================
-   RESPONSIVE (Para celulares)
-========================================== */
-@media screen and (max-width: 700px) {
     .project-header {
         flex-direction: column;
         align-items: center;
@@ -516,21 +264,59 @@
     }
 
     .project-title {
+        font-size: 1.2rem;
         text-align: center;
     }
-    
+
     .news-date {
         margin-top: 0;
     }
 
-    .project-item-image.project-item-image--multi {
+    .project-image {
+        max-height: 320px;
+    }
+
+    .project-image.small-image {
+        max-height: 200px;
+    }
+
+    /* Apilar todas las imágenes en celular */
+    .project-item-image.project-item-image--multi:not(:has(> :nth-child(3))),
+    .project-item-image.project-item-image--multi:has(> :nth-child(3)) {
         display: flex;
         flex-direction: column;
+        gap: 10px;
+        max-width: 100%; 
     }
     
-    .project-item-image.project-item-image--multi .project-image.news-side-by-side {
+    .project-item-image.project-item-image--multi:not(:has(> :nth-child(3))) .project-image,
+    .project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image,
+    .project-item-image.project-item-image--multi:has(> :nth-child(3)) .project-image:nth-child(3) {
         height: auto;
-        max-height: 400px;
-        width: 100%;
+        max-height: 250px;
+        width: 100%; 
+        max-width: 100%;
+        margin-top: 0; /* Resetea el margen de 20px en celular para que queden alineadas */
+        object-fit: cover;
+    }
+}
+
+@media screen and (width <= 400px) {
+    .project-item {
+        padding: 14px 12px;
+        border-left-width: 3px;
+        margin-bottom: 24px;
+    }
+
+    .project-image {
+        max-height: 240px;
+    }
+
+    .project-image.small-image {
+        max-height: 160px;
+    }
+
+    .project-title {
+        font-size: 1rem;
     }
 }

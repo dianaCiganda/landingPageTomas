@@ -13,7 +13,7 @@ export const supervisions = [
   {
     id: 2,
     type: 'Research Internship',
-    student: 'Caitlin Kulhmann',
+    student: 'Caitlin Kuhlmann',
     program: 'School for International Training (SIT), USA. Climate Change and Marine Biology in Southern Patagonia and Antarctica',
     hostInstitution: 'Centro Austral de Investigaciones Científicas (CADIC-CONICET), Argentina',
     title: '¿Cuál es el impacto de especies invasoras en la estructura de la red trófica en el Área Marina Protegida Namuncurá - Banco Burdwood?',

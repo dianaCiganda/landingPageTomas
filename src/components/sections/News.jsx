@@ -14,8 +14,7 @@ const newsData = [
       {
         src: `${BASE}assets/news/news.jpeg`,
         alt: "Reconstructing ancient food webs Tierra del Fuego",
-        className: "news-side-by-side" // <-- AGREGAR
-      },
+         className: "small-image"      },
     ],
     paragraphs: [
       <>
@@ -263,7 +262,7 @@ const News = () => {
             <div key={news.id} className="project-item">
               <div className="project-item-layout">
                 <div className="project-item-content">
-                  
+
                   {/* ENCABEZADO CON TÍTULO Y FECHA */}
                   <div className="project-header">
                     <h2 className="project-title">{news.title}</h2>
@@ -279,15 +278,14 @@ const News = () => {
                   </div>
 
                   <div
-                    className={`project-item-image ${news.images?.length > 1 ? "project-item-image--multi" : ""
-                      }`}
-                  >
+  className={`project-item-image ${news.images?.length > 1 ? "project-item-image--multi" : ""}`}
+>
                     {news.images?.map((img, idx) => (
                       <img
                         key={idx}
                         src={img.src}
                         alt={img.alt}
-                        className={`project-image ${img.className || ''}`} 
+                        className={`project-image ${img.className || ''}`}
                         loading="lazy"
                       />
                     ))}
