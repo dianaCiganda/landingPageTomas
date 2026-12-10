@@ -6,7 +6,7 @@ import Header from "../layout/Header";
 const CVPage = () => {
   const [isLoading, setIsLoading] = useState(true);
 
-  const pdfUrl = `${import.meta.env.BASE_URL}assets/cvTomas.pdf`;
+  const pdfUrl = `${import.meta.env.BASE_URL}assets/cv.pdf`;
 
   return (
     <>

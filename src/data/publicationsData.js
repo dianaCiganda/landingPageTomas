@@ -2,6 +2,18 @@
 export const publications = [
   {
     id: 1,
+    title: "Reconstructing ancient ecosystems: guanaco and marine carrion as drivers of predator-prey networks in Southern South America",
+    authors: "Fernando C. Santiago, Ulises Balza & Tomás I. Marina",
+    year: 2026,
+    journal: "Frontiers in Ecology and Evolution",
+    doi: "10.3389/fevo.2026.1952606",
+    url: "https://doi.org/10.3389/fevo.2026.1952606",
+    pdf: "assets/Featured-pub-0.pdf",
+    image: "assets/Featured-pub-1-new.png",
+    projectIds: []
+  },
+  {
+    id: 2,
     title: "First evidence of correlated ecosystem service and food web robustness in a sub-Antarctic marine protected area",
     authors: "J. Mitchell Porter, Luciana Riccialdelli, Gustavo A. Lovrich & Tomás I. Marina",
     year: 2026,
@@ -13,7 +25,7 @@ export const publications = [
     projectIds: [4]
   },
   {
-    id: 2,
+    id: 3,
     title: "Disentangling the structure of an Antarctic plankton food web in bloom and non-bloom conditions",
     authors: "Sarah L. Mayr, Irene R. Schloss, Maximiliano D. García, Gastón O. Almandoz, Julieta S. Antoni & Tomás I. Marina",
     year: 2026,
@@ -25,7 +37,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 3,
+    id: 4,
     title: "The response of trophic interaction networks to multiple stressors along a large-scale latitudinal range in the Southern Hemisphere",
     authors: "Tomás I. Marina, Leonardo A. Saravia, Iara D. Rodriguez, Manuela Funes, Georgina Cordone, Santiago R. Doyle, Anahí Silvestro, David E. Galván, Susanne Kortsch & Fernando R. Momo",
     year: 2024,
@@ -37,7 +49,7 @@ export const publications = [
     projectIds: [2]
   },
   {
-    id: 4,
+    id: 5,
     title: "Standardising research on marine biological carbon pathways required to estimate sequestration at Polar and sub-Polar latitudes",
     authors: "Simon Morley, David K. A. Barnes, Camila Neder, ... Tomás I. Marina, ... & Oliver Zielinski",
     year: 2026,
@@ -49,7 +61,7 @@ export const publications = [
     projectIds: [3]
   },
   {
-    id: 5,
+    id: 6,
     title: "Marine trophic architecture and hidden ecological connections in the Strait of Magellan: keystone species and ecosystem resilience",
     authors: "Claudia D. Andrade, Taryn Sepúlveda, Cristóbal Rivera, Cristian Aldea & Tomás I. Marina",
     year: 2026,
@@ -61,7 +73,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 6,
+    id: 7,
     title: "Food web structure and species' role in an oceanic Marine Protected Area in the subantarctic",
     authors: "Melina Scian, Luciana Riccialdelli & Tomás I. Marina",
     year: 2025,
@@ -73,7 +85,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 7,
+    id: 8,
     title: "Complex network of trophic interactions in Burdwood Bank, a sub-Antarctic oceanic marine protected area",
     authors: "Tomás I. Marina, Irene R. Schloss, Gustavo Lovrich, … & Luciana Riccialdelli",
     year: 2024,
@@ -85,7 +97,7 @@ export const publications = [
     projectIds: [4]
   },
   {
-    id: 8,
+    id: 9,
     title: "New insights into the Weddell Sea ecosystem applying a quantitative network approach",
     authors: "Tomás I. Marina, Leonardo A. Saravia & Susanne Kortsch",
     year: 2024,
@@ -97,7 +109,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 9,
+    id: 10,
     title: "Estimating the Impact of Biodiversity Loss in a Marine Antarctic Food Web",
     authors: "Vanesa Salinas, Georgina Cordone, Tomás I. Marina & Fernando R. Momo",
     year: 2024,
@@ -109,7 +121,7 @@ export const publications = [
     projectIds: [3]
   },
   {
-    id: 10,
+    id: 11,
     title: "Complejidad y estabilidad en redes tróficas: un análisis de redes empíricas",
     authors: "Tomás I. Marina & Nathan Colbrunn",
     year: 2023,
@@ -121,7 +133,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 11,
+    id: 12,
     title: "Ecological networks of an Antarctic ecosystem: a full description of non-trophic interactions",
     authors: "Vanesa Salinas, Tomás I. Marina, Georgina Cordone & Fernando R. Momo",
     year: 2023,
@@ -133,7 +145,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 12,
+    id: 13,
     title: "Una revisión de los efectos de los cambios ambientales antropogénicos en las interacciones tróficas de cuatro ecosistemas marinos entre los 45° y 62° S",
     authors: "Tomás I. Marina & Leonardo A. Saravia",
     year: 2022,
@@ -145,7 +157,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 13,
+    id: 14,
     title: "Food web rewiring drives long-term compositional differences and late-disturbance interactions at the community level",
     authors: "Francesco Polazzo, Tomás I. Marina, Melina Crettaz-Minaglia & Andreu Rico",
     year: 2022,
@@ -157,7 +169,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 14,
+    id: 15,
     title: "Marine food webs are more complex but less stable in sub-Antarctic (Beagle Channel, Argentina) than in Antarctic (Potter Cove, Antarctic Peninsula) regions",
     authors: "Iara D. Rodríguez, Tomás I. Marina, Irene R. Schloss & Leonardo A. Saravia",
     year: 2022,
@@ -169,7 +181,7 @@ export const publications = [
     projectIds: [3]
   },
   {
-    id: 15,
+    id: 16,
     title: "Ecological network assembly: how the regional metaweb influences local food webs",
     authors: "Leonardo A. Saravia, Tomás I. Marina, Nadiah Kristensen, Marleen De Troch & Fernando R. Momo",
     year: 2022,
@@ -181,7 +193,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 16,
+    id: 17,
     title: "Southern Ocean food webs: progress, prognoses, future priorities and opportunities for policy makers",
     authors: "Stacey A. McCormack, Jessica Melbourne-Thomas, Rowan Trebilco, Gary Griffith, Simeon L. Hill, Carie Hoover, Nadine M. Johnston, Tomás I. Marina … & Andrew J. Constable",
     year: 2021,
@@ -193,7 +205,7 @@ export const publications = [
     projectIds: [5]
   },
   {
-    id: 17,
+    id: 18,
     title: "Green vs brown food web: Effects of habitat type on multidimensional stability proxies for a highly-resolved Antarctic food web",
     authors: "Georgina Cordone, Vanesa Salinas, Tomás I. Marina, Santiago R. Doyle, Francesca Pasotti, Leonardo A. Saravia & Fernando R. Momo",
     year: 2020,
@@ -205,7 +217,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 18,
+    id: 19,
     title: "Seaweeds in the Antarctic marine coastal food web",
     authors: "Fernando R. Momo, Georgina Cordone, Tomás I. Marina, Vanesa Salinas, Gabriela L. Campana, Mariano Valli, Santiago R. Doyle & Leonardo A. Saravia",
     year: 2020,
@@ -217,7 +229,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 19,
+    id: 20,
     title: "Soil fauna community and ecosystem's resilience: a food web approach",
     authors: "Gisela Maggiotto, Leticia Sabatté, Tomás I. Marina, Luciana Fueyo-Sánchez, Angélica M. Ramírez Londoño, Mónica Díaz Porres, Macarena Rionda, Marianela Domínguez, Rosa Perelli & Fernando R. Momo",
     year: 2019,
@@ -229,7 +241,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 20,
+    id: 21,
     title: "Effects of macroalgae loss in an Antarctic marine food web: applying extinction thresholds to food web studies",
     authors: "Georgina Cordone, Tomás I. Marina, Vanesa Salinas, Santiago R. Doyle, Leonardo A. Saravia & Fernando R. Momo",
     year: 2018,
@@ -241,7 +253,7 @@ export const publications = [
     projectIds: [6]
   },
   {
-    id: 21,
+    id: 22,
     title: "Long-finned Pilot Whale (Globicephala melas Traill, 1809) subspecies in the Atlantic Ocean: are there differences in their skulls?",
     authors: "Tomás I. Marina, María Constanza Marchesi & R. Natalie P. Goodall",
     year: 2018,
@@ -253,7 +265,7 @@ export const publications = [
     projectIds: []
   },
   {
-    id: 22,
+    id: 23,
     title: "Architecture of marine food webs: To be or not be a 'small-world'",
     authors: "Tomás I. Marina, Leonardo A. Saravia, Georgina Cordone, Vanesa Salinas, Santiago R. Doyle & Fernando R. Momo",
     year: 2018,
@@ -265,7 +277,7 @@ export const publications = [
     projectIds: [6]
   },
   {
-    id: 23,
+    id: 24,
     title: "The food web of Potter Cove (Antarctica): complexity, structure and function",
     authors: "Tomás I. Marina, Vanesa Salinas, Georgina Cordone, Gabriela Campana, Eugenia Moreira, Dolores Deregibus, Luciana Torre, Ricardo Sahade, Marcos Tatián, Esteban Barrera Oro, Marleen De Troch, Santiago R. Doyle, María Liliana Quartino, Leonardo A. Saravia & Fernando R. Momo",
     year: 2018,
@@ -277,7 +289,7 @@ export const publications = [
     projectIds: [6]
   },
   {
-    id: 24,
+    id: 25,
     title: "Respuesta de la comunidad de fitoplancton y zooplancton al afloramiento de agua subterránea y surgencia costera en la península de Yucatán, México",
     authors: "Tomás I. Marina, Jorge A. Herrera-Silveira & Israel Medina-Gómez",
     year: 2017,

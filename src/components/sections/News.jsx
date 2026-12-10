@@ -8,6 +8,70 @@ const newsData = [
   {
     id: 1,
     title:
+      "New Interdisciplinary Collaboration: Reconstructing Ancient Food Webs at the End of the World (Tierra del Fuego, Argentina)",
+    images: [
+      {
+        src: `${BASE}assets/news/Imagen_new_1.png`,
+        alt: "Reconstructing ancient food webs Tierra del Fuego",
+      },
+      {
+        src: `${BASE}assets/news/Imagen_new_2.png`,
+        alt: "Zooarchaeological dataset steppe and forest habitats",
+      },
+      {
+        src: `${BASE}assets/news/Imagen_new_3.png`,
+        alt: "Guanaco and marine carrion trophic network",
+      },
+    ],
+    paragraphs: [
+      <>
+        I am pleased to share the first publication resulting from a new
+        interdisciplinary collaboration with zooarchaeologist Dr. Fernando C.
+        Santiago, a colleague at CADIC-CONICET, alongside Dr. Ulises Balza
+        (UNTDF–ICPA). Published in <em>Frontiers in Ecology and Evolution</em>{" "}
+        in November 2026, our study—"
+        <em>
+          Reconstructing ancient ecosystems: guanaco and marine carrion as
+          drivers of predator-prey networks in Southern South America
+        </em>
+        "—bridges zooarchaeology and ecological network modeling to move beyond
+        traditional taxonomic lists. By integrating a dataset of 50
+        archaeological contexts spanning the late Pleistocene to the late
+        Holocene (12,500 to 200 years BP), we developed the first probabilistic,
+        trait-based bipartite network reconstruction of ancient predator-prey
+        assemblages across steppe and forest habitats in northern Tierra del
+        Fuego.
+      </>,
+      <>
+        Explicitly embedding humans (<em>Homo sapiens</em>) as nodes within these
+        ancient trophic networks revealed a major chronological shift in
+        community architecture. Following megafaunal extinction and island
+        isolation during the mid-Holocene, the guanaco (<em>Lama guanicoe</em>)
+        emerged as an enduring keystone herbivore, while marine-derived carrion
+        and littoral resources (mollusks and pinnipeds) provided critical energy
+        subsidies. Our models show that hunter-gatherers acted as highly plastic
+        generalist consumers—employing broad-spectrum strategies in the steppe
+        and specialized coastal reliance in the forest—and demonstrate that
+        guanaco and marine necromass served as foundational trophic stabilizers,
+        sustaining ecosystem and subsistence resilience over millennia.
+      </>,
+      <>
+        The full open-access article is available here:{" "}
+        <a
+          href="https://doi.org/10.3389/fevo.2026.1952606"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="news-link"
+        >
+          https://doi.org/10.3389/fevo.2026.1952606
+        </a>
+        .
+      </>,
+    ],
+  },
+  {
+    id: 2,
+    title:
       "Active Participation in the 12th SCAR Open Science Conference in Oslo, Norway",
     images: [
       {
@@ -74,7 +138,7 @@ const newsData = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "New Role as Associate Editor of Ecological Indicators",
     images: [
       {
@@ -118,7 +182,7 @@ const newsData = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title:
       "New Role as Member of the PCAPS Task Team on Antarctic Extremes and Sustainability (TAES)",
     images: [
