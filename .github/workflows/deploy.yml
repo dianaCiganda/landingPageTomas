@@ -5,10 +5,16 @@ on:
     branches:
       - main
 
+# Permisos necesarios para que GitHub Pages funcione
 permissions:
   contents: read
   pages: write
   id-token: write
+
+# Permite cancelar despliegues en curso si hay uno nuevo
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -22,6 +28,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: 'npm' # Acelera la instalación guardando dependencias en caché
 
       - name: Install dependencies
         run: npm install
@@ -29,8 +36,11 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v4 # Prepara el entorno de Pages
+
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v3 # (v3 sigue vigente y evita el error de Node 24 por ahora)
         with:
           path: ./dist
 
@@ -40,7 +50,9 @@ jobs:
 
     environment:
       name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }} # Asigna la URL final al entorno
 
     steps:
-      - name: Deploy
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
