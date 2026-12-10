@@ -99,8 +99,7 @@ const Publications = () => {
   const featuredPublications = allPublications.filter(pub => pub.id >= 1 && pub.id <= 3);
 
   // Full list order
-  const fullListOrder = [2, 1, 4, 5, 6, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24];
-
+const fullListOrder = [3, 2, 5, 6, 7, 8, 9, 10, 4, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25];
   const fullListPublications = allPublications
     .filter(pub => fullListOrder.includes(pub.id))
     .sort((a, b) => fullListOrder.indexOf(a.id) - fullListOrder.indexOf(b.id));

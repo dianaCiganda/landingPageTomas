@@ -7,20 +7,14 @@ const BASE = import.meta.env.BASE_URL; // "/" en dev, "/landingPageTomas/" en pr
 const newsData = [
   {
     id: 1,
+    date: "November, 2026",
     title:
       "New Interdisciplinary Collaboration: Reconstructing Ancient Food Webs at the End of the World (Tierra del Fuego, Argentina)",
     images: [
       {
-        src: `${BASE}assets/news/Imagen_new_1.png`,
+        src: `${BASE}assets/news/news.jpeg`,
         alt: "Reconstructing ancient food webs Tierra del Fuego",
-      },
-      {
-        src: `${BASE}assets/news/Imagen_new_2.png`,
-        alt: "Zooarchaeological dataset steppe and forest habitats",
-      },
-      {
-        src: `${BASE}assets/news/Imagen_new_3.png`,
-        alt: "Guanaco and marine carrion trophic network",
+        className: "news-side-by-side" // <-- AGREGAR
       },
     ],
     paragraphs: [
@@ -70,7 +64,53 @@ const newsData = [
     ],
   },
   {
+    id: 3,
+    date: "September, 2026",
+    title: "New Role as Associate Editor of Ecological Indicators",
+    images: [
+      {
+        src: `${BASE}assets/news/Imagen_2_1.png`,
+        alt: "Ecological Indicators Associate Editor",
+      },
+    ],
+    paragraphs: [
+      <>
+        I am pleased to announce that, starting September 1st, 2026, I have
+        joined the editorial board of <em>Ecological Indicators</em> (Elsevier)
+        as an Associate Editor. The journal serves as a leading international
+        forum dedicated to integrating the monitoring and assessment of
+        ecological and environmental indicators with direct management
+        practices. It publishes cutting-edge research spanning theoretical
+        development, quantitative modeling, index testing, and multiscale
+        assessments across aquatic and terrestrial systems, bridging rigorous
+        scientific evaluation with environmental policy.
+      </>,
+      <>
+        In this role, I look forward to contributing my expertise in
+        quantitative ecological modeling, complex network analysis, and marine
+        ecosystem dynamics across high-latitude regions. My focus will center on
+        submissions that advance novel methodological steps to assess ecosystem
+        structure, resilience, and multi-stressor impacts. I warmly encourage
+        colleagues and researchers working on innovative indicator development,
+        applied ecological modeling, and management-oriented assessments to
+        consider submitting their work to <em>Ecological Indicators</em>.
+      </>,
+      <>
+        Link to Ecological Indicators:{" "}
+        <a
+          href="https://www.sciencedirect.com/journal/ecological-indicators"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="news-link"
+        >
+          https://www.sciencedirect.com/journal/ecological-indicators
+        </a>
+      </>,
+    ],
+  },
+  {
     id: 2,
+    date: "August, 2026",
     title:
       "Active Participation in the 12th SCAR Open Science Conference in Oslo, Norway",
     images: [
@@ -138,51 +178,8 @@ const newsData = [
     ],
   },
   {
-    id: 3,
-    title: "New Role as Associate Editor of Ecological Indicators",
-    images: [
-      {
-        src: `${BASE}assets/news/Imagen_2_1.png`,
-        alt: "Ecological Indicators Associate Editor",
-      },
-    ],
-    paragraphs: [
-      <>
-        I am pleased to announce that, starting September 1st, 2026, I have
-        joined the editorial board of <em>Ecological Indicators</em> (Elsevier)
-        as an Associate Editor. The journal serves as a leading international
-        forum dedicated to integrating the monitoring and assessment of
-        ecological and environmental indicators with direct management
-        practices. It publishes cutting-edge research spanning theoretical
-        development, quantitative modeling, index testing, and multiscale
-        assessments across aquatic and terrestrial systems, bridging rigorous
-        scientific evaluation with environmental policy.
-      </>,
-      <>
-        In this role, I look forward to contributing my expertise in
-        quantitative ecological modeling, complex network analysis, and marine
-        ecosystem dynamics across high-latitude regions. My focus will center on
-        submissions that advance novel methodological steps to assess ecosystem
-        structure, resilience, and multi-stressor impacts. I warmly encourage
-        colleagues and researchers working on innovative indicator development,
-        applied ecological modeling, and management-oriented assessments to
-        consider submitting their work to <em>Ecological Indicators</em>.
-      </>,
-      <>
-        Link to Ecological Indicators:{" "}
-        <a
-          href="https://www.sciencedirect.com/journal/ecological-indicators"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="news-link"
-        >
-          https://www.sciencedirect.com/journal/ecological-indicators
-        </a>
-      </>,
-    ],
-  },
-  {
     id: 4,
+    date: "July, 2026",
     title:
       "New Role as Member of the PCAPS Task Team on Antarctic Extremes and Sustainability (TAES)",
     images: [
@@ -266,8 +263,11 @@ const News = () => {
             <div key={news.id} className="project-item">
               <div className="project-item-layout">
                 <div className="project-item-content">
+                  
+                  {/* ENCABEZADO CON TÍTULO Y FECHA */}
                   <div className="project-header">
                     <h2 className="project-title">{news.title}</h2>
+                    {news.date && <span className="news-date">{news.date}</span>}
                   </div>
 
                   <div className="news-text">
@@ -279,16 +279,15 @@ const News = () => {
                   </div>
 
                   <div
-                    className={`project-item-image ${
-                      news.images?.length > 1 ? "project-item-image--multi" : ""
-                    }`}
+                    className={`project-item-image ${news.images?.length > 1 ? "project-item-image--multi" : ""
+                      }`}
                   >
                     {news.images?.map((img, idx) => (
                       <img
                         key={idx}
                         src={img.src}
                         alt={img.alt}
-                        className="project-image"
+                        className={`project-image ${img.className || ''}`} 
                         loading="lazy"
                       />
                     ))}

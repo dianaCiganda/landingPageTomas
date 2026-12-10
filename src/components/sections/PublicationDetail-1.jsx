@@ -515,10 +515,10 @@ const PublicationDetail1 = () => {
             <span className="journal-meta">
               {hasSearch ? (
                 <>
-                  , vol. {highlightText(publication.volume, searchTerm)}, {highlightText(publication.year.toString(), searchTerm)}, pp. {highlightText(publication.pages, searchTerm)}
+                  {publication.volume && `, vol. ${highlightText(publication.volume, searchTerm)}`}, {highlightText(publication.year.toString(), searchTerm)}{publication.pages && `, pp. ${highlightText(publication.pages, searchTerm)}`}
                 </>
               ) : (
-                `, vol. ${publication.volume}, ${publication.year}, pp. ${publication.pages}`
+                <>{publication.volume && `, vol. ${publication.volume}`}, {publication.year}{publication.pages && `, pp. ${publication.pages}`}</>
               )}
             </span>
           </div>

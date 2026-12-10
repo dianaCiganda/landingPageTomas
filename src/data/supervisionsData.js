@@ -18,7 +18,7 @@ export const supervisions = [
     hostInstitution: 'Centro Austral de Investigaciones Científicas (CADIC-CONICET), Argentina',
     title: '¿Cuál es el impacto de especies invasoras en la estructura de la red trófica en el Área Marina Protegida Namuncurá - Banco Burdwood?',
     period: '11.2026 - 12.2026',
-    pdf: 'assets/supervisions/.pdf',
+    pdf: 'assets/supervisions/caitlin.pdf',
     relatedPublication: null
   },
   {
